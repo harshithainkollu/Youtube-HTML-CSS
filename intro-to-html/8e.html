@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Uber ride</title>
+    
+    <style>
+
+      p{
+        font-family: Arial;
+      }
+      .request {
+        font-size: 40px;
+        margin-top: 0px;
+        margin-bottom: 25px;
+      }
+
+      .pickup,
+      .destination {
+        height:30px;
+        display: block;
+        margin-bottom: 10px ;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        background-color: rgb(240, 240, 240);
+        border: none;
+        width: 400px;
+        font-size: 16px;
+      }
+      
+      .Request-button,
+      .schedule-button {
+        margin-top: 35px;
+        font-size: 16px;
+        padding-top: 15px;
+        padding-left: 25px;
+        padding-right: 25px;
+        padding-bottom: 15px;
+        margin-right: 20px;
+        border:none
+      }
+
+      .Request-button {
+        background-color: black;
+        color:white
+      }
+
+      .schedule-button {
+        background-color: rgb(240, 240, 240);;
+      }
+
+    </style>
+  </head>
+  <body>
+
+    <p class="request">
+      Request a ride now
+    </p>
+
+    <input class="pickup" type="text" placeholder="Enter pickup location">
+
+    <input class="destination" type="text" placeholder="Enter destination">
+    
+    <button class="Request-button">
+      Request now
+    </button>
+
+    <button class="schedule-button">
+      Schedule for later
+    </button>
+
+  </body>
+</html>
